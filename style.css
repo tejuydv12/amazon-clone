@@ -1,0 +1,328 @@
+* {
+    margin: 0;
+    border: border-box;
+    font-style: Arial;
+}
+
+.navbar {
+    height: 65px;
+    background-color: #1f1f1f;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.nav-logo {
+    height: 60px;
+    width: 120px;
+    margin-bottom:3%;
+
+}
+
+.logo1 {
+
+    background-image:url(logo.png);
+    background-size: cover;
+    height: 70px;
+    width: 100%;
+    
+    
+}
+
+.border {
+    border: 2px solid transparent
+}
+
+.border:hover {
+    border: 2px solid white;
+}
+
+/* box2*/
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+
+.add-first {
+    color: #cccccc;
+    font-size: 0.8rem;
+    margin: left 15px;
+}
+
+.add-sec {
+    font-size: 1rem;
+    margin-left: 3px;
+}
+
+/*box 3*/
+.nav-search {
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+    width: 600px;
+    height: 40px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.select-search {
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 7px;
+    border-bottom-left-radius: 7px;
+    border: none;
+}
+
+.search-input {
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+
+
+}
+
+.Search-icon {
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    background-color: #febd68;
+    border-top-right-radius: 7px;
+    border-bottom-right-radius: 7px;
+    color: #0f1111;
+}
+
+.nav-search:hover {
+    border: 2px solid #febd68
+}
+
+
+/*box 4*/
+span {
+    font-size: 0.7rem;
+}
+
+.nav-secound {
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/*box6*/
+.nav-cart i {
+    font-size: 38px;
+}
+
+.nav-cart {
+    font-size: 0.85rem;
+    font-weight: 700px;
+}
+
+/*panel*/
+.panel {
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.panel-ops p {
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-ops {
+    width: 70%;
+    font-size: 0.85;
+}
+
+.panel-deals {
+    font-size: 0.9;
+    font-weight: 700;
+}
+
+/*hero section*/
+.hero-section {
+    background-image: url('backgroundimage.jpg');
+    height: 380px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+}
+
+.hero-msg {
+    background-color: white;
+    height: 40px;
+    width: 80%;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-bottom: 25px;
+
+}
+
+.hero-msg a {
+    color: #007185;
+}
+
+/*shop section*/
+.shop-section {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(88, 224, 234);
+    flex-wrap: wrap;
+    row-gap: 1rem;
+}
+
+.box {
+    border: 2px solid transparent;
+    background-color: white;
+    height: 300px;
+    width: 23%;
+    padding: 20px 0px 15px;
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.box-content p {
+    color: #007185;
+    font-weight: 700;
+}
+
+.img-box {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-img1 {
+    background-image: url(health.jpg);
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img2 {
+    background-image: url(home.jpg);
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img3 {
+    background-image: url(Appliances.jpg);
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img4 {
+    background-image: url(make.jpg);
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img5 {
+    background-image:url(womenscloths.jpg);
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img6 {
+    background-image:url(bags2.jpg);
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img7 {
+    background-image:url(gadgets.jpg) ;
+    height: 235px;
+    background-size: cover;
+}
+
+.box-img8 {
+    background-image:url(menscloths.jpg) ;
+    height: 235px;
+    background-size: contain;
+}
+/*footer*/
+footer{
+    margin:15px ;
+}
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+
+}
+.footpanel2{
+    background-color:#222f3d;
+    color: white;
+    height:500px ;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    columns: #dddddd;
+}
+ul p{
+    font-size: 1.1rem;
+}
+.foot-panel3{
+    background-color: #211f20;
+    color: white;
+    border-top:0.5px solid white;
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.logo {
+
+    background-image: url(logo.png);
+    background-size: cover;
+    height: 70px;
+    width: 100px;
+    margin: 10px;
+}
+.foot-panel4{
+    background-color: #0f1111;
+    color: white;
+    text-align: center;
+    height: 80px;
+    width: 100%;
+}
+.pages {
+    font-size: 0.7rem;
+   padding-top: 25px;
+    text-align: center;
+}
+.copyright{
+font-size: 0.7rem;
+padding-top: 2px;
+text-align: center;
+}
